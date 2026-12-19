@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bobs IoT — Projects</title>
+  <meta name="description" content="Apps, tools and IoT projects by Bobs IoT.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2322d3a6'/><text x='16' y='22' font-size='16' font-family='Arial' font-weight='700' text-anchor='middle' fill='%230b1020'>B</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#" class="brand"><span class="logo">B</span><span id="site-name">Bobs IoT</span></a>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <p class="eyebrow">bobsiot.com</p>
+      <h1 id="hero-title">Bobs IoT</h1>
+      <p class="lead" id="hero-tagline"></p>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <section id="projects" class="wrap">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <input id="search" type="search" placeholder="Search projects…" aria-label="Search projects">
+      </div>
+      <div class="filters" id="filters" role="toolbar" aria-label="Filter by tag"></div>
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>No projects match that.</p>
+    </section>
+
+    <section id="about" class="wrap block">
+      <h2>About</h2>
+      <p id="about-text"></p>
+    </section>
+
+    <section id="contact" class="wrap block">
+      <h2>Contact</h2>
+      <div class="contact" id="contact-links"></div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>© <span id="year"></span> <span id="footer-name"></span></span>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
