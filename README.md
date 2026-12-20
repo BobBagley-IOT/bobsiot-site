@@ -28,7 +28,7 @@ A tiny, fast BitTorrent client for Windows written from scratch in C++20, with n
 A Windows cleanup toolkit. Scans for bloatware, adware and telemetry and removes them safely (with a restore point first). Also rolls back NVIDIA drivers, uninstalls apps along with their leftovers, and shows what's eating your disk space.
 
 `Windows` `C#` `WPF` `.NET 8` · Needs the free [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)
-**[Download PCGuard v1.0](downloads/PCGuard-v1.0.zip)**
+**[Download PCGuard v1.0.1](downloads/PCGuard-v1.0.1.zip)**
 
 ## Running the apps
 

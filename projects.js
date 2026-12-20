@@ -60,7 +60,7 @@ window.PROJECTS = [
     links: {
       github: "",
       demo: "",
-      download: "downloads/PCGuard-v1.0.zip"
+      download: "downloads/PCGuard-v1.0.1.zip"
     }
   }
 ];
